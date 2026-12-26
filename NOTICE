@@ -1,0 +1,26 @@
+Folio — Standalone 10-K Research Reader (Static Public Edition)
+Copyright 2026 ZenYoda3
+
+This distribution includes excerpts derived from:
+
+1. EDGAR-CORPUS
+   Lefteris Loukas, Manos Fergadiotis, Ion Androutsopoulos, and Prodromos Malakasiotis (2021).
+   "EDGAR-CORPUS: Billions of Tokens Make The World Go Round."
+   Proceedings of the Third Workshop on Economics and Natural Language Processing (ECONLP 2021).
+   Dataset: https://huggingface.co/datasets/eloukas/edgar-corpus
+   License: Apache License, Version 2.0
+
+   Notice of modification: Source Form 10-K text from EDGAR-CORPUS was normalized into
+   sectioned excerpts and individual verbatim passages were selected locally afterwards by
+   topic and shared words or numbers. Raw model answers are not published in this static edition.
+
+2. SEC EDGAR Public Filings and Issuer Directory
+   Underlying annual reports (Form 10-K) are public US Securities and Exchange Commission
+   (SEC) EDGAR filings, and issuer names in the 500-company sample are matched by CIK against
+   the public SEC EDGAR issuer directory (https://www.sec.gov/files/company_tickers.json).
+
+No Rights Claimed Over Third-Party Filings or Trademarks; No Endorsement:
+The Apache-2.0 license in this repository applies solely to the Folio static viewer
+packaging and scripts and claims no rights over any issuer's SEC filing text, corporate
+names, or trademarks. Inclusion of any issuer implies no affiliation with or endorsement by
+the US Securities and Exchange Commission or any named company.
